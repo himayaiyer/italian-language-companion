@@ -2,11 +2,7 @@
 
 I'm learning Italian, and the hardest part for a beginner is hearing real
 conversations at a level you can actually follow. This little tool turns a short
-dialogue into an audio episode: two ElevenLabs voices act it out, and you get an
-MP3 for the commute plus a read-along transcript with translations and vocabulary.
-
-I built it with Codex as a weekend project, and I use Codex to write each new
-dialogue at my level.
+dialogue into an audio episode: two ElevenLabs voices act it out, and you get an audio for the commute plus a read-along transcript with translations and vocabulary.
 
 ## What it does
 
