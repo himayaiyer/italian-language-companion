@@ -1,0 +1,27 @@
+{
+  "title": "Al bar: ordinare un caffè",
+  "level": "A1",
+  "speed": 0.85,
+  "speakers": {
+    "Barista": "REPLACE with a voice name from: python speak.py voices",
+    "Cliente": "REPLACE with a different voice name"
+  },
+  "lines": [
+    {"speaker": "Barista", "text": "Buongiorno! Cosa prende?", "english": "Good morning! What will you have?"},
+    {"speaker": "Cliente", "text": "Buongiorno. Un cappuccino, per favore.", "english": "Good morning. A cappuccino, please."},
+    {"speaker": "Barista", "text": "Certo. Qualcosa da mangiare?", "english": "Of course. Something to eat?"},
+    {"speaker": "Cliente", "text": "Sì, un cornetto alla crema.", "english": "Yes, a cream croissant."},
+    {"speaker": "Barista", "text": "Al banco o al tavolo?", "english": "At the counter or at a table?"},
+    {"speaker": "Cliente", "text": "Al banco, grazie. Quanto costa?", "english": "At the counter, thanks. How much is it?"},
+    {"speaker": "Barista", "text": "Sono tre euro e venti.", "english": "That's three euros twenty."},
+    {"speaker": "Cliente", "text": "Ecco a lei. Buona giornata!", "english": "Here you are. Have a good day!"},
+    {"speaker": "Barista", "text": "Grazie, altrettanto!", "english": "Thank you, same to you!"}
+  ],
+  "vocabulary": [
+    {"word": "Cosa prende?", "meaning": "What will you have? (polite)"},
+    {"word": "il cornetto", "meaning": "croissant"},
+    {"word": "al banco", "meaning": "at the counter (cheaper than sitting down)"},
+    {"word": "Quanto costa?", "meaning": "How much is it?"},
+    {"word": "altrettanto", "meaning": "same to you"}
+  ]
+}
